@@ -1,0 +1,14 @@
+* tests
+* better way of handling manual entry in admin (e.g. not needing to be sequential for steps 7 and 8)
+* writing exceptions that send errors to Slack instead of having things fail silently
+* fabfile for deployment
+* how to more efficiently bake and handle static files? just require front-end code to check S3 and, if not present, default to mccelections API?
+* snapshot AP data to S3
+* update all file paths to relative references
+* update nginx CORS to accept a list of domains instead of a single domain
+* add admin support for relevant commands that must currently run on CLI
+* ingestion script for AP test calendar
+* progress indicator for archive loading
+* upgrade to Django 1.10
+* upgrade to Python 3.X (requires changing to DRF?)
+* upgrade to Ubuntu 16

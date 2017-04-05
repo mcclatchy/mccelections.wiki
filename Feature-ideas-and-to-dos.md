@@ -2,7 +2,7 @@
 * [ ] better way of handling manual entry in admin (e.g. not needing to be sequential for steps 7 and 8)
 * [ ] writing exceptions that send errors to Slack instead of having things fail silently
 * [ ] fabfile for deployment
-* [ ] how to more efficiently bake and handle static files? just require front-end code to check S3 and, if not present, default to mccelections API? (Update 4/5/17: I have a solution for this already written, but it's too slow to use for sizeable elections. I recently devised a way to do this more efficiently.)
+* [ ] how to more efficiently bake and handle static files? just require front-end code to check S3 and, if not present, default to mccelections API? (*Update 4/5/17*: I have a solution for this already written, but it's too slow to use for sizeable elections. I recently devised a way to do this more efficiently.)
 * [ ] snapshot AP data to S3 
 * [ ] update all file paths to relative references
 * [ ] update nginx CORS to accept a list of domains instead of a single domain

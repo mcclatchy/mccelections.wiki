@@ -8,7 +8,7 @@
 * [ ] update nginx CORS to accept a list of domains instead of a single domain
 * [ ] add admin support for relevant commands that must currently run on CLI
 * [ ] ingestion script for AP test calendar
-* [ ] progress indicator for archive loading
+* [ ] ~~progress indicator for archive loading~~ (Update 4/5/17: won't be necessary after S3 baking is implemented)
 * [ ] upgrade to Django 1.10
 * [ ] upgrade to Python 3.X (requires changing to Django REST Framework? A good bit of DRF is already in the code, btu commented out)
 * [ ] upgrade to Ubuntu 16

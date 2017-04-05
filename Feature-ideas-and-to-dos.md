@@ -1,5 +1,5 @@
 * [ ] tests
-* [ ] better way of handling manual entry in admin (e.g. not needing to be sequential for steps 7 and 8)
+* [ ] better way of handling manual entry in admin (e.g. not needing to be sequential for steps 7 and 8) (we don't plan to use the admin because of the complexity involved and going forward we'll most likely only use the Google Sheet import method for manual entry)
 * [ ] writing exceptions that send errors to Slack instead of having things fail silently
 * [ ] fabfile for deployment
 * [ ] creating ways to execute CLI commands via the admin (e.g. `download_elections` and `election_auto`)

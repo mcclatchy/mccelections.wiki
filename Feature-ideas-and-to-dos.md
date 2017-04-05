@@ -10,5 +10,5 @@
 * ingestion script for AP test calendar
 * progress indicator for archive loading
 * upgrade to Django 1.10
-* upgrade to Python 3.X (requires changing to DRF?)
+* upgrade to Python 3.X (requires changing to Django REST Framework? A good bit of DRF is already in the code, btu commented out)
 * upgrade to Ubuntu 16

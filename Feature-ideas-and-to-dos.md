@@ -3,7 +3,7 @@
 * [ ] writing exceptions that send errors to Slack instead of having things fail silently
 * [ ] fabfile for deployment
 * [ ] how to more efficiently bake and handle static files? just require front-end code to check S3 and, if not present, default to mccelections API?
-* [ ] snapshot AP data to S3 (I have a solution for this already written, but it's too slow to use for sizeable elections. I know know how I'll do this more efficiently.)
+* [ ] snapshot AP data to S3 (Update 4/5/17: I have a solution for this already written, but it's too slow to use for sizeable elections. I recently devised a way to do this more efficiently.)
 * [ ] update all file paths to relative references
 * [ ] update nginx CORS to accept a list of domains instead of a single domain
 * [ ] add admin support for relevant commands that must currently run on CLI

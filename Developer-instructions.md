@@ -59,7 +59,11 @@ Migrate that
 
     ./manage.py migrate
 
-If you changed the admin, you might need to reboot the server for those changes to appear
+If you changed the admin, you'll need to restart uwsgi:
+
+    sudo service uwsgi restart
+
+If you still don't see changes after that, you might need to reboot the server:
 
     sudo reboot
 

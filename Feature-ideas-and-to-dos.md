@@ -13,3 +13,4 @@
 * [ ] upgrade to Python 3.X (requires changing to Django REST Framework? A good bit of DRF is already in the code, btu commented out)
 * [ ] upgrade to Ubuntu 16
 * [ ] better way of handling manual entry in admin (e.g. not needing to be sequential for steps 7 and 8) (we don't plan to use the admin because of the complexity involved and going forward we'll most likely only use the Google Sheet import method for manual entry)
+* [ ] better abstract pieces of `XXXX_auto` scripts and use **kwargs to pass in necessary vars
